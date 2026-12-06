@@ -10,11 +10,11 @@ if [ "$EUID" -ne 0 ]; then
 fi
 
 # Variabelen
-WIFI_SSID="Robotoo"
-WIFI_PASS="d2aQy34sjF67!"
+WIFI_SSID=""
+WIFI_PASS=""
 WIFI_IFACE="wlP1p1s0"
-IPPingDevice1="172.18.108.12" #Robot
-IPPingDevice2="172.18.108.11" #Pi
+IPPingDevice1="" #Robot
+IPPingDevice2="" #Pi
 
 #Om de 2 seconden wordt een pakketje verstuurd dat beantwoord moet worden binnen de 3 seconden. 
 #Als er mistens 1 pakketje beantwoord terugkomt is de functie true
