@@ -33,9 +33,9 @@ nmcli connection add type wifi con-name "$WIFI_SSID" ifname "$WIFI_IFACE" ssid "
 echo "Wi-Fi instellingen toepassen..."
 nmcli connection modify "$WIFI_SSID" \
     ipv4.method manual \
-    ipv4.addresses "172.18.108.10/24" \
-    ipv4.gateway "172.18.108.1" \
-    ipv4.dns "172.18.108.1,8.8.8.8" \
+    ipv4.addresses "" \
+    ipv4.gateway "" \
+    ipv4.dns "" \
     connection.autoconnect yes \
     connection.autoconnect-priority 10 \
     connection.autoconnect-retries 0 \
